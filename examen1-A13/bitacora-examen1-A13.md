@@ -207,36 +207,50 @@ No se ejecutaron comandos porque el ejercicio es de interpretación. El enunciad
 
 ### Antes y predicción
 
-Espero registrar y publicar únicamente la bitácora y `salida/pendientes.txt`, conservando los demás archivos en Ubuntu.
+Espero registrar únicamente la bitácora y `salida/pendientes.txt` en Git, conservando el registro original y el respaldo en Ubuntu. La publicación remota requiere una comprobación adicional.
 
 ### Comandos y salida real
 
-Comandos previstos desde `examen1-A13` (pendientes de ejecución):
-
 ```bash
 git status --short
-git add -- bitacora-examen1-A13.md salida/pendientes.txt
-git --no-pager diff --cached
-git commit -m "Registrar examen 1 Compucenter A13"
+git add bitacora-examen1-A13.md salida/pendientes.txt
+git diff --cached --name-only
+git commit -m "Examen parcial Compucenter A13"
 git log -1 --oneline
-git push origin main
 git status
 ```
 
-Salida real: pendiente de registrar.
+Archivos preparados (salida real):
+
+```text
+examen1-A13/bitacora-examen1-A13.md
+examen1-A13/salida/pendientes.txt
+```
+
+Commit y estado (fragmentos de la salida real):
+
+```text
+[main 6b4d278] Examen parcial Compucenter A13
+ 2 files changed, 244 insertions(+)
+ create mode 100644 examen1-A13/bitacora-examen1-A13.md
+ create mode 100644 examen1-A13/salida/pendientes.txt
+6b4d278 (HEAD -> main) Examen parcial Compucenter A13
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+```
 
 ### Después y explicación
 
-Pendiente de ejecutar y verificar la entrega. `git add` prepara los dos archivos indicados; `git diff --cached` revisa lo preparado; `git commit` registra los cambios; `git log` muestra el identificador del commit y `git push` publica los cambios en GitHub.
+Con `git add` preparé los dos archivos solicitados. Con `git diff --cached --name-only` comprobé sus nombres y con `git commit` registré el cambio local. `git log` mostró el commit `6b4d278`. Git indicó que la rama local estaba un commit por delante de `origin/main`; las carpetas `backup/` y `entrada/` permanecieron sin seguimiento. El modo 100644 mostrado por Git no equivale al permiso 640 verificado en Ubuntu: Git no conserva todos los permisos POSIX.
+
+No ejecuté `git push` para el examen. El registro local está comprobado, pero la publicación remota y la entrega todavía están pendientes.
 
 ## Cierre
 
-Qué conservé y qué cambió: conservé las cinco órdenes del registro original y su respaldo. Generé el archivo de dos órdenes pendientes y cambié sus permisos a 640 sin modificar su contenido.
+Qué conservé y qué cambió: conservé las cinco órdenes del registro original y su respaldo. Generé el archivo de dos órdenes pendientes y cambié sus permisos a 640 sin modificar su contenido. Registré la bitácora y el archivo de pendientes en Git.
 
-Qué quedó pendiente: confirmar el código A13, revisar las respuestas del ejercicio 6 y completar la publicación del ejercicio 7.
+Qué quedó pendiente: confirmar el código A13 con el docente, revisar las respuestas del ejercicio 6 y confirmar el medio de publicación y entrega del examen.
 
 Incidencia técnica (sin credenciales): ninguna en los ejercicios prácticos del 1 al 5.
 
-Enlace de entrega: pendiente de verificar después de publicar.
-
-El hash puede comunicarse en el mensaje de entrega después de crear el commit.
+Enlace de entrega: pendiente de confirmar y verificar. Commit local de registro del examen: `6b4d278`.
