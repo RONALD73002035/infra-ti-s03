@@ -218,12 +218,12 @@ Se obtuvo el comportamiento previsto y se restauró el modo 660 del reporte comp
 ## Cierre
 
 - **Qué aprendí:** la pertenencia a grupos y los permisos de los archivos y directorios permiten aplicar el principio de mínimo privilegio. `sudo -u`, `cat`, `test -w` y los códigos de salida permiten comprobar el acceso efectivo.
-- **Estado final documentado:** directorio 770 y reporte 660, de `root:ucps_s04`; caja pertenece al grupo y auditoría no. Este estado se comprobó al finalizar el laboratorio original. La verificación posterior de las cuentas está documentada, pero todavía falta comprobar nuevamente el modo actual del directorio y reporte compartidos.
-- **Qué quedó pendiente y por qué:** publicar esta bitácora, verificar su commit y confirmar el código A13 con el docente.
+- **Estado final verificado:** directorio 770 y reporte 660 de root:ucps_s04. Caja: lectura 0 y escritura 0. Auditoría: lectura 1 y escritura 1.
+- **Qué quedó pendiente:** confirmar el código A13 con el docente.
 - **Repositorio de destino:** https://github.com/RONALD73002035/infra-ti-s03
 - **Ruta de entrega:** `semana-04-permisos/bitacora-s04-s08-A13.md`.
-- **Enlace al commit en GitHub:** pendiente hasta realizar el commit y push.
-- **Hash del commit:** pendiente de obtener mediante `git log`.
+- **Enlace al commit:** https://github.com/RONALD73002035/infra-ti-s03/commit/3536a71
+- **Hash del commit:** 3536a71
 - **Alcance de la publicación:** Git registra la bitácora, no reproduce íntegramente los propietarios, grupos ni permisos de Linux. No se publica el directorio `/srv` ni información del sistema.
 
 No registrar contraseñas, tokens ni datos personales de otros usuarios.

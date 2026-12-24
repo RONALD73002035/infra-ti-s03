@@ -174,10 +174,10 @@ Se obtuvo la denegación esperada y se recuperó la lectura. Se restauraron prop
 
 - **Qué aprendí:** los permisos y la propiedad son mecanismos distintos. `chmod` modifica los permisos; `chown` modifica propietario y grupo. `ls -l` permite comprobar ambos.
 - **Estado final del laboratorio:** `reporte.txt` en 640 y `traspaso.txt` en 600, ambos bajo mi usuario y grupo personal.
-- **Qué quedó pendiente y por qué:** únicamente publicar esta bitácora y registrar su commit real de publicación. El código A13 es provisional. No se requiere repetir el laboratorio para documentar los resultados ya demostrados.
+- **Qué quedó pendiente:** confirmar el código A13 con el docente.
 - **Repositorio de destino:** https://github.com/RONALD73002035/infra-ti-s03
 - **Ruta de entrega:** `semana-04-permisos/bitacora-s04-s07-A13.md`.
-- **Enlace al commit en GitHub:** pendiente hasta realizar el commit y push.
-- **Hash del commit:** pendiente de obtener mediante `git log`.
+- **Enlace al commit:** https://github.com/RONALD73002035/infra-ti-s03/commit/3536a71
+- **Hash del commit:** 3536a71
 
 No registrar contraseñas, tokens ni datos personales de otros usuarios.
