@@ -5,7 +5,7 @@ Código: A13 (provisional)
 Entorno: Ubuntu 22.04 LTS / WSL 1  
 Ruta del repositorio: `~/repositorios/infra-ti-s03`  
 Rama de trabajo: `main`  
-Estado: parcial (ejercicios prácticos ejecutados; entrega pendiente)
+Estado: ejecutado y publicado en GitHub.
 
 ## 1. Preparar el espacio
 
@@ -243,14 +243,14 @@ Your branch is ahead of 'origin/main' by 1 commit.
 
 Con `git add` preparé los dos archivos solicitados. Con `git diff --cached --name-only` comprobé sus nombres y con `git commit` registré el cambio local. `git log` mostró el commit `6b4d278`. Git indicó que la rama local estaba un commit por delante de `origin/main`; las carpetas `backup/` y `entrada/` permanecieron sin seguimiento. El modo 100644 mostrado por Git no equivale al permiso 640 verificado en Ubuntu: Git no conserva todos los permisos POSIX.
 
-No ejecuté `git push` para el examen. El registro local está comprobado, pero la publicación remota y la entrega todavía están pendientes.
+Se ejecutó git push origin main. La publicación se comprobó en GitHub mediante el commit 701231a.
 
 ## Cierre
 
 Qué conservé y qué cambió: conservé las cinco órdenes del registro original y su respaldo. Generé el archivo de dos órdenes pendientes y cambié sus permisos a 640 sin modificar su contenido. Registré la bitácora y el archivo de pendientes en Git.
 
-Qué quedó pendiente: confirmar el código A13 con el docente, revisar las respuestas del ejercicio 6 y confirmar el medio de publicación y entrega del examen.
+Qué quedó pendiente: entrega en el aula virtual y confirmación del código A13.
 
 Incidencia técnica (sin credenciales): ninguna en los ejercicios prácticos del 1 al 5.
 
-Enlace de entrega: pendiente de confirmar y verificar. Commit local de registro del examen: `6b4d278`.
+Enlace de entrega: https://github.com/RONALD73002035/infra-ti-s03/tree/main/examen1-A13. Commit de publicación: 701231a.
